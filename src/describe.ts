@@ -9,11 +9,14 @@ function capsLine(spec: ModelSpec, edit: boolean): string {
   if (caps.background) parts.push(`background: ${caps.background.join("|")}`)
   if (caps.formats) parts.push(`format: ${caps.formats.join("|")}`)
   parts.push(`n <= ${caps.maxN}`)
-  if (edit && spec.edit) {
-    parts.push(`images <= ${spec.edit.maxImages}`)
-    if (spec.edit.mask) parts.push("mask")
-  }
   return parts.join("; ")
+}
+
+function editLine(spec: ModelSpec): string {
+  if (!spec.edit) return "not supported"
+  const extra = [`images <= ${spec.edit.maxImages}`, ...(spec.edit.mask ? ["mask"] : [])].join("; ")
+  const settings = capsLine(spec, true)
+  return settings === capsLine(spec, false) ? `same settings; ${extra}` : `${settings}; ${extra}`
 }
 
 export function describeTool(config: Config): string {
@@ -31,7 +34,7 @@ export function describeTool(config: Config): string {
       const tag = id === provider.defaultModel ? " (provider default)" : ""
       lines.push(`- ${provider.name}/${id}${tag}${spec.note ? `: ${spec.note}` : ""}`)
       lines.push(`  generate: ${capsLine(spec, false)}`)
-      lines.push(`  edit: ${capsLine(spec, true)}`)
+      lines.push(`  edit: ${editLine(spec)}`)
     }
   }
   return lines.join("\n")
