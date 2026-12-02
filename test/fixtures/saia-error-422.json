@@ -1,0 +1,16 @@
+{
+  "detail": [
+    {
+      "type": "value_error",
+      "loc": [
+        "body",
+        "size"
+      ],
+      "msg": "Value error, Both width and height must be multiples of 8 for optimal quality.",
+      "input": "1672x941",
+      "ctx": {
+        "error": {}
+      }
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "error": {
+    "origin": "router",
+    "message": "The requested model is not approved for this API key. An org or group admin can approve it in the Model Library (https://app.requesty.ai/model-library) or add it to the access list attached to this key or group"
+  }
+}

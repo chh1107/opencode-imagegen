@@ -1,0 +1,21 @@
+{
+  "created": 0,
+  "data": [
+    {
+      "b64_json": "iVBORw0KGgoAAAANSUhEUgAAAAQAAAAECAIAAAAmkwkpAAAADklEQVR4nGNoQAIMxHEAcFIYAYPG8BkAAAAASUVORK5CYII="
+    }
+  ],
+  "usage": {
+    "input_tokens": 7,
+    "input_tokens_details": {
+      "image_tokens": 0,
+      "text_tokens": 7
+    },
+    "output_tokens": 1120,
+    "output_tokens_details": {
+      "image_tokens": 1120,
+      "text_tokens": 0
+    },
+    "total_tokens": 1127
+  }
+}

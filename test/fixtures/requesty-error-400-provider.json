@@ -1,0 +1,6 @@
+{
+  "error": {
+    "origin": "provider",
+    "message": "Invalid size '1672x941'. Width and height must both be divisible by 16."
+  }
+}

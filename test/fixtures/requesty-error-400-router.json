@@ -1,0 +1,6 @@
+{
+  "error": {
+    "origin": "router",
+    "message": "Invalid request. See https://docs.requesty.ai/api-reference for the expected schema"
+  }
+}
